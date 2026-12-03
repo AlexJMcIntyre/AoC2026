@@ -26,7 +26,7 @@ for se in enumerate(map):
         # cannot start a square here, continue
         continue
 
-    if isTree(x,y):
+    if s=='#':
         #print("possible top left at",x,y)
         for sx in range(x+1, WIDTH):
             if isTree(sx,y):
