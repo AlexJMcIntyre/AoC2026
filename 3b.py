@@ -28,7 +28,7 @@ for se in enumerate(map):
         # cannot start a square here, continue
         continue
 
-    if isTree(x,y):
+    if s=='#':
         #print("possible first corner at ",x,y)
         #search for a top right corner in every square right and equal below
         for x1 in range (x+1, WIDTH):
